@@ -1,0 +1,15 @@
+# Variáveis de ambiente (NUNCA subir isso!)
+.env
+
+# Banco de dados de sessão do ADK
+**/.adk/
+
+# Planilha gerada (opcional, remova essa linha se quiser subir)
+musicas.xlsx
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+.venv/
